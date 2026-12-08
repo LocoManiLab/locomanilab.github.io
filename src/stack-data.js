@@ -20,6 +20,7 @@ export const organizations = {
   tri: { name: "Toyota Research Institute", logo: "tri.svg" },
   ucsd: { name: "UC San Diego", logo: "ucsd.webp" },
   dexmal: { name: "Dexmal", logo: "dexmal.jpg" },
+  tokenhub: { name: "Alibaba Token Hub", logo: "alibaba-token-hub.webp" },
 };
 
 export const policyProfiles = [
@@ -94,6 +95,17 @@ export const policyProfiles = [
     url: "https://yuantianyuan01.github.io/FastWAM/",
     organizations: ["tsinghua"],
     affiliation: "Tsinghua · Galaxea AI",
+  },
+];
+
+// Arena-only policies: shown in the result tables, not in the integrated
+// policy roster above.
+export const externalPolicyProfiles = [
+  {
+    name: "λ₀",
+    url: "https://lambdahumanoid.github.io/",
+    organizations: ["tokenhub"],
+    affiliation: "Alibaba Token Hub · Amap, Alibaba Group",
   },
 ];
 

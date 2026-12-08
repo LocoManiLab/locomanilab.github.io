@@ -1,6 +1,10 @@
 import { resultTables } from "./results-data.js?v=20261017-results";
 import { enhanceControllerRadar } from "./controller-radar.js?v=20261017-home-studies";
-import { policyProfiles, policyLogo } from "./stack-data.js";
+import {
+  policyProfiles,
+  externalPolicyProfiles,
+  policyLogo,
+} from "./stack-data.js";
 
 const escape = (value) =>
   String(value).replace(
@@ -15,7 +19,12 @@ const escape = (value) =>
       })[char],
   );
 
-const policies = new Map(policyProfiles.map((policy) => [policy.name, policy]));
+const policies = new Map(
+  [...policyProfiles, ...externalPolicyProfiles].map((policy) => [
+    policy.name,
+    policy,
+  ]),
+);
 const rolloutPolicyIds = new Map([
   ["DM0.5", "dm05"],
   ["StarVLA-α", "starvla"],
@@ -29,6 +38,7 @@ const rolloutPolicyIds = new Map([
   ["SmolVLA", "smolvla"],
   ["Diffusion Policy", "dp_robocasa"],
   ["Fast-WAM", "fastwam"],
+  ["λ₀", "lambda0"],
 ]);
 
 function policyIdentity(name, group = false) {

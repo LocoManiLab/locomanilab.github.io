@@ -39,7 +39,8 @@
   height: calc(var(--mark-size) * 1.16);
 }
 .organization-mark[data-organization="pi"] img,
-.organization-mark[data-organization="xiaomi"] img {
+.organization-mark[data-organization="xiaomi"] img,
+.organization-mark[data-organization="tokenhub"] img {
   height: calc(var(--mark-size) * 0.9);
 }
 .organization-mark[data-organization="ailab"] {
