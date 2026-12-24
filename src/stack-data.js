@@ -21,6 +21,7 @@ export const organizations = {
   ucsd: { name: "UC San Diego", logo: "ucsd.webp" },
   dexmal: { name: "Dexmal", logo: "dexmal.jpg" },
   tokenhub: { name: "Alibaba Token Hub", logo: "alibaba-token-hub.webp" },
+  gamma: { name: "GAMMA Robotics", logo: "gamma-robotics-mark.webp" },
 };
 
 export const policyProfiles = [
@@ -101,6 +102,12 @@ export const policyProfiles = [
 // Arena-only policies: shown in the result tables, not in the integrated
 // policy roster above.
 export const externalPolicyProfiles = [
+  {
+    name: "γ₀",
+    url: "https://gamma0-robotics.github.io/",
+    organizations: ["gamma", "teleai"],
+    affiliation: "GAMMA Robotics · TeleAI, China Telecom",
+  },
   {
     name: "λ₀",
     url: "https://lambdahumanoid.github.io/",

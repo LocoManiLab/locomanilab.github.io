@@ -26,6 +26,7 @@ const seenSettings = new Set([
 const supplementalCatalogs = [
   "dm05-rollouts-catalog.json",
   "lambda0-rollouts-catalog.json",
+  "gamma0-rollouts-catalog.json",
 ];
 
 // Keep the original hosting proof intact while publishing the current roster.
