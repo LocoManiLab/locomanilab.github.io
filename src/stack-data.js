@@ -103,6 +103,11 @@ export const policyProfiles = [
 // policy roster above.
 export const externalPolicyProfiles = [
   {
+    name: "DM1-Flash",
+    organizations: ["dexmal"],
+    affiliation: "Dexmal",
+  },
+  {
     name: "γ₀",
     url: "https://gamma0-robotics.github.io/",
     organizations: ["gamma", "teleai"],

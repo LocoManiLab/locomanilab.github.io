@@ -305,7 +305,7 @@
 .table-policy-link {
   color: inherit;
 }
-.table-policy-link:hover .table-policy-name {
+a.table-policy-link:hover .table-policy-name {
   color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 3px;

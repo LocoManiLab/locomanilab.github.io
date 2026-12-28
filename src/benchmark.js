@@ -46,9 +46,10 @@ function policyIdentity(name, group = false) {
   const policy = policies.get(name === "GR00T" ? "GR00T N1.7" : name);
   if (!policy) return escape(name);
   const content = `<span class="table-policy-brand">${policyLogo(policy)}</span><span class="table-policy-name">${escape(name)}</span>`;
-  return group
-    ? `<span class="table-policy-group">${content}</span>`
-    : `<a class="table-policy-link" href="${escape(policy.url)}" target="_blank" rel="noopener">${content}</a>`;
+  if (group) return `<span class="table-policy-group">${content}</span>`;
+  // A policy without a public page yet renders its name without a link.
+  if (!policy.url) return `<span class="table-policy-link">${content}</span>`;
+  return `<a class="table-policy-link" href="${escape(policy.url)}" target="_blank" rel="noopener">${content}</a>`;
 }
 
 function policyRollouts(name) {
