@@ -31,7 +31,7 @@ const rolloutPolicyIds = new Map([
   ["PRTS", "prts"],
   ["π₀.₅", "pi05"],
   ["GR00T N1.7", "gr00t"],
-  ["XR-1", "xr1"],
+  ["Xiaomi-Robotics-1", "xr1"],
   ["InternVLA-A1.5", "internvla_a15"],
   ["Ψ₀", "psi0"],
   ["X-VLA", "xvla"],

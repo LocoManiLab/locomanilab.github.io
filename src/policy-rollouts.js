@@ -29,6 +29,9 @@ const supplementalCatalogs = [
   "gamma0-rollouts-catalog.json",
 ];
 
+// Display names that changed after the verified catalog was frozen.
+const currentPolicyLabels = new Map([["xr1", "Xiaomi-Robotics-1"]]);
+
 // Keep the original hosting proof intact while publishing the current roster.
 export function publishedRolloutCatalog(catalog) {
   const policyIds = new Set(
@@ -40,9 +43,12 @@ export function publishedRolloutCatalog(catalog) {
   const taskIds = new Set(groups.map((group) => group.task));
   const settingIds = new Set(groups.map((group) => group.setting));
   const includedPolicies = new Set(groups.map((group) => group.policy));
-  const policies = catalog.policies.filter((policy) =>
-    includedPolicies.has(policy.id),
-  );
+  const policies = catalog.policies
+    .filter((policy) => includedPolicies.has(policy.id))
+    .map((policy) => ({
+      ...policy,
+      label: currentPolicyLabels.get(policy.id) ?? policy.label,
+    }));
   const tasks = catalog.tasks.filter((task) => taskIds.has(task.id));
   const settings = catalog.settings.filter((setting) =>
     settingIds.has(setting.id),

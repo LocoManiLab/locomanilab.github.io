@@ -27,7 +27,7 @@ export const organizations = {
 export const policyProfiles = [
   {
     name: "DM0.5",
-    url: "https://github.com/dexmal/opendm",
+    url: "https://www.dexmal.com/blog/dm0.5",
     organizations: ["dexmal"],
     affiliation: "Dexmal",
   },
@@ -56,7 +56,7 @@ export const policyProfiles = [
     affiliation: "NVIDIA",
   },
   {
-    name: "XR-1",
+    name: "Xiaomi-Robotics-1",
     url: "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
     organizations: ["xiaomi"],
     affiliation: "Xiaomi Robotics",
@@ -104,6 +104,7 @@ export const policyProfiles = [
 export const externalPolicyProfiles = [
   {
     name: "DM1-Flash",
+    url: "https://www.dexmal.com/blog/dm1-flash",
     organizations: ["dexmal"],
     affiliation: "Dexmal",
   },
