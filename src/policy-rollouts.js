@@ -30,7 +30,10 @@ const supplementalCatalogs = [
 ];
 
 // Display names that changed after the verified catalog was frozen.
-const currentPolicyLabels = new Map([["xr1", "Xiaomi-Robotics-1"]]);
+const currentPolicyLabels = new Map([
+  ["xr1", "Xiaomi-Robotics-1"],
+  ["gamma0", "Gamma Zero（γ₀）"],
+]);
 
 // Keep the original hosting proof intact while publishing the current roster.
 export function publishedRolloutCatalog(catalog) {

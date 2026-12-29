@@ -109,7 +109,7 @@ export const externalPolicyProfiles = [
     affiliation: "Dexmal",
   },
   {
-    name: "γ₀",
+    name: "Gamma Zero（γ₀）",
     url: "https://gamma0-robotics.github.io/",
     organizations: ["gamma", "teleai"],
     affiliation: "GAMMA Robotics · TeleAI, China Telecom",

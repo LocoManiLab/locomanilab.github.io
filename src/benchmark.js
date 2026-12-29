@@ -39,7 +39,7 @@ const rolloutPolicyIds = new Map([
   ["Diffusion Policy", "dp_robocasa"],
   ["Fast-WAM", "fastwam"],
   ["λ₀", "lambda0"],
-  ["γ₀", "gamma0"],
+  ["Gamma Zero（γ₀）", "gamma0"],
 ]);
 
 function policyIdentity(name, group = false) {
