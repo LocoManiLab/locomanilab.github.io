@@ -614,3 +614,114 @@
     transition: none;
   }
 }
+
+/* Dated leaderboard updates, newest first, above the result tables. */
+.leaderboard-page .arena-news {
+  /* GAMMA Robotics purple, sampled from its logo. */
+  --news-accent: #5600bd;
+  margin: 0 0 28px;
+  padding: 20px 24px 14px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 12px 40px -30px #1e2d5850;
+}
+.leaderboard-page .arena-news-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 24px;
+  margin-bottom: 8px;
+}
+.leaderboard-page .arena-news-head h2 {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: 0;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.leaderboard-page .arena-news-head p {
+  margin: 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+.leaderboard-page .arena-news-list {
+  margin: 0;
+  padding: 0 10px 0 0;
+  list-style: none;
+  max-height: 244px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.leaderboard-page .arena-news-list:focus-visible {
+  outline: 2px solid var(--news-accent);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+.leaderboard-page .arena-news-item {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 18px;
+  padding: 9px 0;
+}
+.leaderboard-page .arena-news-item + .arena-news-item {
+  border-top: 1px solid #eceef3;
+}
+.leaderboard-page .arena-news-item time {
+  position: relative;
+  padding-left: 17px;
+  font-size: 12px;
+  line-height: 1.65;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.leaderboard-page .arena-news-item time::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.58em;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid #c7b6e4;
+  border-radius: 50%;
+  background: white;
+}
+.leaderboard-page .arena-news-item:first-child time {
+  font-weight: 600;
+  color: var(--news-accent);
+}
+.leaderboard-page .arena-news-item:first-child time::before {
+  border-color: var(--news-accent);
+  background: var(--news-accent);
+  box-shadow: 0 0 0 3px #5600bd24;
+}
+.leaderboard-page .arena-news-item p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #3b4153;
+}
+.leaderboard-page .arena-news-item a {
+  font-weight: 550;
+  color: var(--news-accent);
+}
+.leaderboard-page .arena-news-item a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 700px) {
+  .leaderboard-page .arena-news {
+    padding: 16px 16px 10px;
+  }
+  .leaderboard-page .arena-news-list {
+    max-height: 320px;
+  }
+  .leaderboard-page .arena-news-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}
