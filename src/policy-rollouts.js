@@ -27,6 +27,7 @@ const supplementalCatalogs = [
   "dm05-rollouts-catalog.json",
   "lambda0-rollouts-catalog.json",
   "gamma0-rollouts-catalog.json",
+  "dm1flash-rollouts-catalog.json",
 ];
 
 // Display names that changed after the verified catalog was frozen.

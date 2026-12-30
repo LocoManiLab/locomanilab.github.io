@@ -40,6 +40,7 @@ const rolloutPolicyIds = new Map([
   ["Fast-WAM", "fastwam"],
   ["λ₀", "lambda0"],
   ["Gamma Zero（γ₀）", "gamma0"],
+  ["DM1-Flash", "dm1flash"],
 ]);
 
 function policyIdentity(name, group = false) {
